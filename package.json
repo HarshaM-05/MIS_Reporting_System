@@ -1,0 +1,13 @@
+{
+  "name": "robotic-arm-mis-root",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "cd server && npm start",
+    "start:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "test": "node --experimental-vm-modules server/node_modules/jest/bin/jest.js --config jest.config.js --runInBand",
+    "seed": "cd server && node init_db.js",
+    "generate-data": "cd server && node scripts/generate_ur3_sample_csv.js"
+  }
+}
