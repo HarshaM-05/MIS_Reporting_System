@@ -24,7 +24,7 @@ This system delivers an industrial-grade Management Information System (MIS) for
 
 ### Step 1: Clone or Navigate to the Workspace
 ```powershell
-cd C:\Users\91636\.gemini\antigravity\scratch\robotic_arm_mis
+cd C:\Users\91636\Desktop
 ```
 
 ### Step 2: Initialize Database and Ingest Initial Telemetry
